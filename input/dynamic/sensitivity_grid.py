@@ -1,0 +1,9 @@
+"""Dynamic sensitivity grid inputs."""
+
+BMAX_VALUES = [0, 50, 100, 150, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1200, 1500, 2000]
+TAU_MAX_VALUES = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+SMOKE_B_COUNT = 3
+SMOKE_D_COUNT = 2
+BASELINE_BMAX = 600
+BASELINE_TAU_MAX = 2
